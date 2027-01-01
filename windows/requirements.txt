@@ -3,7 +3,7 @@
 # Windows specific dependencies
 certifi==2026.11.20
 plyer==2.1.0
-py2exe==0.14.2.0
+py2exe==0.14.3.0
 pypiwin32==223
 winshell==0.6
 # python-gtk3-install.ps1 has special installation method for PyGObject.
